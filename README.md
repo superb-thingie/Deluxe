@@ -7,8 +7,9 @@ The most notable addition is Tax, a new 3rd factor alongside chips and mult, and
 This mod currently adds:
 - The **Tax** mechanic.
 - 20 **jokers**
-- 10 **blinds** (all are **showdown blinds**)
-- the **Blaze** (and blaze flush) poker hand, which is basically 5 face cards
-- and some other misc content like tarots, enhancements etc.
+- 11 **blinds**
+- 5 **Decks**
+- - **Attenuators**, which are detrimental versions of enhanced cards
+- and some other misc content like spectrals, editions etc.
 
 <img width="333" height="216" alt="balatro_deluxe" src="https://github.com/user-attachments/assets/28e4c841-2463-4538-ae5d-8f9c72e50979" />
