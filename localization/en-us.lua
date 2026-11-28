@@ -308,8 +308,8 @@ return {
             j_ele_shadow = {
                 name = "Shadow Art",
                 text = {
-                    "{X:mult,C:white}X#1#{} Mult",
-                    "for every {C:ele_attenuator}attenuator{} scored",
+                    "{X:mult,C:white}X#1#{} Mult for",
+                    "every {C:ele_attenuator}attenuator{} scored",
                 },
             },
         },
