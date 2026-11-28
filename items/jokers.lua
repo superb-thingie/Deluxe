@@ -151,11 +151,9 @@ SMODS.Joker {
             chips = 50
         }
     },
-
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.chips, card.ability.extra.mult } }
     end,
-
     calculate = function(self, card, context)
         if context.individual and context.cardarea == G.play and
             SMODS.has_enhancement(context.other_card, 'm_steel') then
@@ -434,7 +432,7 @@ SMODS.Joker {
     atlas = 'mixol',
     pos = { x = 0, y = 0 },
     display_size = { w = 71, h = 95 },
-    config = { extra = { mult = 6, amp = 0.1 }, },
+    config = { extra = { mult = 6, amp = 0.1, method = 'j_ele_mixel_tax' }, },
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.mult, card.ability.extra.amp } }
     end,
@@ -594,4 +592,37 @@ SMODS.Joker {
             end
         end
     end
+}
+SMODS.Joker {
+    key = "bootleg",
+    atlas = "jokers",
+    pos = { x = 4, y = 3 },
+    cost = 7,
+    rarity = 2,
+    config = {
+        extra = {
+            eqmult = 2,
+            gain = 2
+        }
+    },
+    loc_vars = function(self, info_queue, card)
+        local bootleg_card = G.GAME.current_round.vremade_bootleg_card or { rank = 'Ace', suit = 'Spades' }
+        return { vars = { card.ability.extra.eqmult, card.ability.extra.gain, localize(bootleg_card.rank, 'ranks') } }
+    end,
+    calculate = function(self, card, context)
+        if context.individual and context.cardarea == G.play and
+            context.other_card:get_id() == G.GAME.current_round.vremade_bootleg_card.id then
+            card.ability.extra.mult = card.ability.extra.eqmult + card.ability.extra.gain
+            return {
+                message = localize { type = 'variable', key = 'a_mult', vars = { card.ability.extra.gain } },
+                colour = SMODS.Gradients.ele_eqmult,
+                delay = 0.45
+            }
+        end
+        if context.joker_main then
+            return {
+                eqmult = card.ability.extra.eqmult
+            }
+        end
+    end,
 }

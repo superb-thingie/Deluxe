@@ -312,6 +312,14 @@ return {
                     "every {C:ele_attenuator}attenuator{} scored",
                 },
             },
+            j_ele_bootleg = {
+                name = "Bootleg Joker",
+                text = {
+                    "This jocker have {O:mult,C:white}=#2#{} Multi added",
+                    "if ther's a {C:attention}random{} rank playing",
+                    "{C:inactive}(Current {C:attention}#3#{C:inactive} rank and {O:mult,C:white}=#1#{C:inactive} multer )",
+                },
+            },
         },
         Tarot = {
             c_ele_effigy = {
