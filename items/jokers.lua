@@ -301,7 +301,7 @@ SMODS.Joker {
     atlas = "jokers",
     pos = { x = 1, y = 2 },
     cost = 8,
-    rarity = 2,
+    rarity = 3,
     config = {
         extra = {
             amp = 0.5,
@@ -313,7 +313,7 @@ SMODS.Joker {
     end,
 
     calculate = function(self, card, context)
-        if  context.before and #context.full_hand == 4 then
+        if  context.initial_scoring_step and #context.full_hand == 4 then
             return {
                 xmult = card.ability.extra.xmult
             }
@@ -472,4 +472,126 @@ SMODS.Joker {
             end
 		end
 	end,
+}
+SMODS.Joker {
+    key = "calculator",
+    atlas = "jokers",
+    pos = { x = 3, y = 3 },
+    cost = 7,
+    rarity = 2,
+    config = {
+        extra = {
+            eqmult = 32
+        }
+    },
+    loc_vars = function(self, info_queue, card)
+        return { vars = { card.ability.extra.eqmult } }
+    end,
+    calculate = function(self, card, context)
+        if context.joker_main then
+            return {
+                eqmult = card.ability.extra.eqmult
+            }
+        end
+    end,
+}
+SMODS.Joker {
+    key = "triad",
+    atlas = "jokers",
+    pos = { x = 1, y = 3 },
+    cost = 4,
+    rarity = 1,
+    config = {
+        extra = {
+            xamp = 0.9
+        }
+    },
+    loc_vars = function(self, info_queue, card)
+        return { vars = { card.ability.extra.xamp } }
+    end,
+    calculate = function(self, card, context)
+        if context.individual and context.cardarea == G.play then
+            local id = context.other_card:get_id()
+            if id <= 10 and id >= 0 and id % 3 == 0 then
+                return {
+                    xamp = card.ability.extra.xamp
+                }
+            end
+        end
+    end
+}
+SMODS.Joker {
+    key = "mandelbrot",
+    atlas = "jokers",
+    pos = { x = 2, y = 3 },
+    cost = 7,
+    rarity = 2,
+    config = {
+        extra = {
+            eqmult = 8,
+            gain = 8
+        }
+    },
+    loc_vars = function(self, info_queue, card)
+        return { vars = { card.ability.extra.eqmult, card.ability.extra.gain } }
+    end,
+    calculate = function(self, card, context)
+        if context.initial_scoring_step then
+            for _, played_card in ipairs(context.full_hand) do
+                if played_card.config.center.key == 'm_ele_opposite'
+                    or played_card.config.center.key == 'm_ele_invert'
+                    or played_card.config.center.key == 'm_ele_lead'
+                    or played_card.config.center.key == 'm_ele_radio'
+                    or played_card.config.center.key == 'm_ele_mag'
+                    or played_card.config.center.key == 'm_ele_corrupt'
+                    or played_card.config.center.key == 'm_ele_fragile' then
+
+                    card.ability.extra.mult = card.ability.extra.eqmult + card.ability.extra.gain
+                    return {
+                        message = localize { type = 'variable', key = 'a_mult', vars = { card.ability.extra.gain } },
+                        colour = SMODS.Gradients.ele_eqmult,
+                        delay = 0.45
+                    }
+                end
+            end
+        end
+        if context.joker_main then
+            return {
+                eqmult = card.ability.extra.eqmult
+            }
+        end
+    end
+}
+SMODS.Joker {
+    key = "shadow",
+    atlas = "jokers",
+    pos = { x = 0, y = 4 },
+    cost = 7,
+    rarity = 2,
+    config = {
+        extra = {
+            xmult = 1.5
+        }
+    },
+    loc_vars = function(self, info_queue, card)
+        return { vars = { card.ability.extra.xmult } }
+    end,
+    calculate = function(self, card, context)
+        local attenuators = {
+            m_ele_opposite = true,
+            m_ele_invert = true,
+            m_ele_lead = true,
+            m_ele_radio = true,
+            m_ele_mag = true,
+            m_ele_corrupt = true,
+            m_ele_fragile = true
+        }
+        if context.individual and context.cardarea == G.play and context.other_card then
+            if attenuators[context.other_card.config.center.key] then
+                return {
+                    xmult = card.ability.extra.xmult
+                }
+            end
+        end
+    end
 }

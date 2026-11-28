@@ -282,36 +282,34 @@ return {
                     "to a {C:chips}#1#{} : {C:mult}#2#{} ratio",
                 },
             },
-            j_ele_majestic = {
-                name = "Majestic Joker",
+            j_ele_calculator = {
+                name = "Calculator",
                 text = {
-                    "{C:mult}+#1#{} mult if played",
-                    "hand contains",
-                    "a {C:attention}#2#",
+                    "{O:mult,C:white}=#1#{} Mult",
                 },
             },
-            j_ele_deceitful = {
-                name = "Deceitful Joker",
+            j_ele_triad = {
+                name = "Triad Trevor",
                 text = {
-                    "{C:chips}+#1#{} chips if played",
-                    "hand contains",
-                    "a {C:attention}#2#",
+                    "Played cards with",
+                    "{C:attention}triad{} rank give",
+                    "{X:ele_amp,C:white}X#1#{} Tax when scored",
+                    "{C:inactive}(9, 6, 3)",
                 },
             },
-            j_ele_court = {
-                name = "The Court",
+            j_ele_mandelbrot = {
+                name = "Mandelbrot Set",
                 text = {
-                    "{X:mult,C:white}X#1#{} mult if played",
-                    "hand contains",
-                    "a {C:attention}#2#",
+                    "Gains {O:mult,C:white}=#2#{} Mult",
+                    "if hand contains an {C:ele_attenuator}attenuator{}",
+                    "{C:inactive}(Currently {O:mult,C:white}=#1#{C:inactive} Mult )",
                 },
             },
-            j_ele_glorious = {
-                name = "Glorious Joker",
+            j_ele_shadow = {
+                name = "Shadow Art",
                 text = {
-                    "{C:chips}+#1#{} Chips and {C:mult}+#2#{} Mult",
-                    "if played hand contains",
-                    "a {C:attention}#3#",
+                    "{X:mult,C:white}X#1#{} Mult",
+                    "for every {C:ele_attenuator}attenuator{} scored",
                 },
             },
         },
@@ -322,35 +320,6 @@ return {
                     "Enhances {C:attention}#1#{}",
                     "selected card to",
                     "a {C:attention}#2#",
-                },
-            },
-        },
-        Planet = { 
-            c_ele_proximab = {
-                name = "Proxima b",
-                text = {
-                    "({V:1}lvl.#1#{}) Level up",
-                    "{C:attention}#2#",
-                    "{C:chips}+#3#{} chips and",
-                    "{C:mult}+#4#{} Mult",
-                },
-            },
-            c_ele_proximac = {
-                name = "Proxima c",
-                text = {
-                    "({V:1}lvl.#1#{}) Level up",
-                    "{C:attention}#2#",
-                    "{C:chips}+#3#{} chips and",
-                    "{C:mult}+#4#{} Mult",
-                },
-            },
-            c_ele_proximad = {
-                name = "Proxima d",
-                text = {
-                    "({V:1}lvl.#1#{}) Level up",
-                    "{C:attention}#2#",
-                    "{C:mult}+#3#{} Mult and",
-                    "{C:chips}+#4#{} chips",
                 },
             },
         },
@@ -373,7 +342,7 @@ return {
                 },
             },
             c_ele_tung = {
-                name = "Tungsten Cube",
+                name = "Density",
                 text = {
                     "{C:attention}+#1#{} hand size",
                     "Add {C:attention}#2#{} random {C:ele_attenuator}Lead{}",
@@ -589,25 +558,13 @@ return {
 		oops = '+0.1 Tax',
         crit = "Critical Hit!",
         fail = "Critical Fail...",
+        tax_up = "Tax Increased",
         supercrit = "Super Critical Hit!!",
         },
-        poker_hand_descriptions = {
-            ele_blaze = {
-                "5 Face cards",
-            },
-            ele_blaze_flush = {
-                "5 Face cards with all",
-                "cards sharing the same suit",
-            },
-            ele_blaze_house = {
-                "5 Face cards that form",
-                "a Three of a Kind and a Pair",
-            },
+        v_dictionary = {
+            a_eqmult = '=#1# Mult',
+            a_tax = '+#1# Tax',
+            a_xtax = 'X#1# Tax',
         },
-        poker_hands = {
-            ele_blaze = "Blaze",
-            ele_blaze_flush = "Blaze Flush",
-            ele_blaze_house = "Blaze House",
-        }
     }
 }

@@ -36,6 +36,14 @@ SMODS.Gradient {
     cycle = 5
 }
 SMODS.Gradient {
+    key = "eqmult",
+    colours = {
+        HEX("ee9891"),
+        HEX("e2a09a"),
+    },
+    cycle = 5
+}
+SMODS.Gradient {
     key = "attenuator",
     colours = {
         HEX("FF5D00"),
@@ -43,6 +51,22 @@ SMODS.Gradient {
 
     },
     cycle = 4
+}
+SMODS.Gradient {
+    key = 'amp',
+    colours = {
+        HEX('75A881'), HEX('6B8D73')
+    },
+    cycle = 5,
+    interpolation = 'trig'
+}
+SMODS.Gradient {
+    key = 'chult',
+    colours = {
+        mix_colours(G.C.PLASMA, G.C.UI_CHIPS, 0.75), mix_colours(G.C.PLASMA, G.C.UI_MULT, 0.75)
+    },
+    cycle = 5,
+    interpolation = 'trig'
 }
 
 assert(SMODS.load_file("items/tax.lua"))()
