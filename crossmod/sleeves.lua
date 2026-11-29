@@ -442,7 +442,7 @@ CardSleeves.Sleeve {
     key = "ultraviolet",
     atlas = "sleeves",
     pos = { x = 4 , y = 0 },
-    config = { extra = { cards = 10, base_tax = 1.25, base_tax_down = 0.8, low_factor = 1.5 } },
+    config = { extra = { cards = 10, base_tax = 1/0.9, base_tax_down = 0.9, low_factor = 1.5 } },
     loc_vars = function(self)
         local key
         if self.get_current_deck_key() == "b_ele_ultraviolet" then
