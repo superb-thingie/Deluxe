@@ -17,7 +17,7 @@ SMODS.Sound{
 }
 G.C.MINT = HEX('75A881')
 G.C.PLASMA = HEX('C863D6')
-G.C.METAL = HEX('d4b79b')
+G.C.UNO = HEX('3A494C')
 G.C.GOLD = HEX('E0AC55')
 G.C.BAD_CHIPS = HEX('FF5D00')
 G.C.BAD_MULT = HEX('5BE0E5')
@@ -79,7 +79,8 @@ assert(SMODS.load_file("items/spectrals.lua"))()
 assert(SMODS.load_file("items/jokers.lua"))()
 assert(SMODS.load_file("items/blinds.lua"))()
 assert(SMODS.load_file("items/tags.lua"))()
-assert(SMODS.load_file("crossmod/boss.lua"))()
+assert(SMODS.load_file("items/actions.lua"))()
+assert(SMODS.load_file("items/uno.lua"))()
 
 if next(SMODS.find_mod("CardSleeves")) then
     assert(SMODS.load_file("crossmod/sleeves.lua"))()

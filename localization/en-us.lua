@@ -331,11 +331,139 @@ return {
                 },
             },
         },
+        Action = {
+            c_ele_draw_red = {
+                name = "Draw +2",
+                text = {
+                    "Adds a {O:uno,C:white}Draw 2{} action",
+                    "to {C:attention}#1#{} selected {V:1}Heart{} cards",
+                },
+            },
+            c_ele_draw_yellow = {
+                name = "Draw +2",
+                text = {
+                    "Adds a {O:uno,C:white}Draw 2{} action",
+                    "to up to {C:attention}#1#{} selected {V:1}Diamond{} cards",
+                },
+            },
+            c_ele_draw_green = {
+                name = "Draw +2",
+                text = {
+                    "Adds a {O:uno,C:white}Draw 2{} action",
+                    "to up to {C:attention}#1#{} selected {V:1}Club{} cards",
+                },
+            },
+            c_ele_draw_blue = {
+                name = "Draw +2",
+                text = {
+                    "Adds a {O:uno,C:white}Draw 2{} action",
+                    "to up to {C:attention}#1#{} selected {V:1}Spade{} cards",
+                },
+            },
+            c_ele_skip_red = {
+                name = "Skip",
+                text = {
+                    "Adds a {O:uno,C:white}Skip{} action",
+                    "to up to {C:attention}#1#{} selected {V:1}Heart{} cards",
+                },
+            },
+            c_ele_skip_yellow = {
+                name = "Skip",
+                text = {
+                    "Adds a {O:uno,C:white}Skip{} action",
+                    "to up to {C:attention}#1#{} selected {V:1}Diamond{} cards",
+                },
+            },
+            c_ele_skip_green = {
+                name = "Skip",
+                text = {
+                    "Adds a {O:uno,C:white}Skip{} action",
+                    "to up to {C:attention}#1#{} selected {V:1}Club{} cards",
+                },
+            },
+            c_ele_skip_blue = {
+                name = "Skip",
+                text = {
+                    "Adds a {O:uno,C:white}Skip{} action",
+                    "to up to {C:attention}#1#{} selected {V:1}Spade{} cards",
+                },
+            },
+            c_ele_reverse_red = {
+                name = "Reverse",
+                text = {
+                    "Adds a {O:uno,C:white}Reverse{} action",
+                    "to {C:attention}#1#{} selected {V:1}Heart{} card",
+                },
+            },
+            c_ele_reverse_yellow = {
+                name = "Reverse",
+                text = {
+                    "Adds a {O:uno,C:white}Reverse{} action",
+                    "to {C:attention}#1#{} selected {V:1}Diamond{} card",
+                },
+            },
+            c_ele_reverse_green = {
+                name = "Reverse",
+                text = {
+                    "Adds a {O:uno,C:white}Reverse{} action",
+                    "to {C:attention}#1#{} selected {V:1}Club{} card",
+                },
+            },
+            c_ele_reverse_blue = {
+                name = "Reverse",
+                text = {
+                    "Adds a {O:uno,C:white}Reverse{} action",
+                    "to {C:attention}#1#{} selected {V:1}Spade{} card",
+                },
+            },
+            c_ele_seven_red = {
+                name = "Seven",
+                text = {
+                    "Adds a {O:uno,C:white}Swap{} action",
+                    "to {C:attention}#1#{} selected {V:1}Heart{} card",
+                },
+            },
+            c_ele_seven_yellow = {
+                name = "Seven",
+                text = {
+                    "Adds a {O:uno,C:white}Swap{} action",
+                    "to {C:attention}#1#{} selected {V:1}Diamond{} card",
+                },
+            },
+            c_ele_seven_green = {
+                name = "Seven",
+                text = {
+                    "Adds a {O:uno,C:white}Swap{} action",
+                    "to {C:attention}#1#{} selected {V:1}Club{} card",
+                },
+            },
+            c_ele_seven_blue = {
+                name = "Seven",
+                text = {
+                    "Adds a {O:uno,C:white}Swap{} action",
+                    "to {C:attention}#1#{} selected {V:1}Spade{} card",
+                },
+            },
+            c_ele_wild = {
+                name = "Wild",
+                text = {
+                    "Adds a {C:attention}random{} action",
+                    "to up to {C:attention}#1#{} selected cards",
+                },
+            },
+            c_ele_wild_draw_4 = {
+                name = "Wild Draw 4",
+                text = {
+                    "Adds a {C:attention}random{} action",
+                    "to {C:attention}#1#{} random cards",
+                },
+            },
+        },
         Spectral = {
             c_ele_duality = {
                 name = "Duality",
                 text = {
-                    "Add {C:dark_edition}Polychrome{} effect",
+                    "Add {C:dark_edition,T:e_polychrome}Polychrome{} effect",
                     "to {C:attention}#1#{} selected card in hand",
                     "and convert it into an {C:ele_attenuator}Attenuator",
                 },
@@ -353,7 +481,7 @@ return {
                 name = "Density",
                 text = {
                     "{C:attention}+#1#{} hand size",
-                    "Add {C:attention}#2#{} random {C:ele_attenuator}Lead{}",
+                    "Add {C:attention}#2#{} random {C:ele_attenuator,T:m_ele_lead}Lead{}",
                     "cards to you hand",
                 },
             },
@@ -422,7 +550,7 @@ return {
                 name = "Utraviolet Deck",
                 text = {
                     "{X:ele_amp,C:white}X#2#{} base tax when hand is played",
-                    "{C:ele_attenuator}Attenuators{} give",
+                    "{C:ele_attenuator,T:dd_ele_attenuator}Attenuators{} give",
                     "{X:ele_amp,C:white}X#3#{} base tax when played",
                     "{C:attention}#1#{} random cards start as {C:ele_attenuator}Attenuators{}",
                 },
@@ -508,52 +636,83 @@ return {
                 },
             },
         },
+        Other = {
+            ele_draw = {
+                name = "Draw +2",
+                text = {
+                    "Draw an {C:attention}extra{} card",
+                    "when scored",
+                },
+            },
+            ele_skip = {
+                name = "Skip",
+                text = {
+                    "{C:FF5D00}-#1#%{} blind size",
+                    "when scored",
+                },
+            },
+            ele_reverse = {
+                name = "Reverse",
+                text = {
+                    "{C:red}+#1#{} discard",
+                    "when scored",
+                },
+            },
+            ele_seven = {
+                name = "Swap",
+                text = {
+                    "Swap {C:chips}Chips{} and {C:mult}Mult{}",
+                    "when scored",
+                },
+            },
+            p_ele_action_normal = {
+                name = "Uno Pack",
+                text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{O:uno,C:white} Action{} cards to",
+                    "be used immediately",
+                },
+            },
+            p_ele_action_jumbo = {
+                name = "Jumbo Uno Pack",
+                text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{O:uno,C:white} Action{} cards to",
+                    "be used immediately",
+                },
+            },
+            p_ele_action_mega = {
+                name = "Mega Uno Pack",
+                text = {
+                    "Choose {C:attention}#1#{} of up to",
+                    "{C:attention}#2#{O:uno,C:white} Action{} cards to",
+                    "be used immediately",
+                },
+            },
+            undiscovered_ele_action = {
+                name = "Not Discovered",
+                text = {
+                    "Purchase or use",
+                    "this card in an",
+                    "unseeded run to",
+                    "learn what it does",
+                },
+            },
+        },
     },
     misc = {
-        quips = {
-        -- Showdown bosses only: the name reveal in the intro
-        fb_bl_ele_final_scepter_name_1 = {"I am Mulberry Scepter.", "Prepare for doom."},
-
-        -- The intro threat (hint at your effect, don't explain it)
-        fb_bl_ele_final_scepter_intro_1 = {"My territory is expanding.", "Incomparable to your chips."},
-        fb_bl_ele_final_scepter_intro_2 = {"It's a buffoon again.", "Won't take long until overwhelmed."},
-
-        -- During the fight
-        fb_bl_ele_final_scepter_big_hand_1 = {"Lucky hit.", "Won't happen twice."},   -- one hand scored 30%+
-        fb_bl_ele_final_scepter_close_1 = {"Close enough.", "You still require to catch up."},             -- your total passed 75%
-        fb_bl_ele_final_scepter_last_hand_1 = {"Last hand.", "Make sure to overestimate."},       -- you're down to your last hand
-        fb_bl_ele_final_scepter_weak_1 = {"Effectively nothing.", "Comparable to a pile of rubble."},                 -- a hand under 10%
-        fb_bl_ele_final_scepter_interrupted_1 = {"You're hasty for what I expect.", "How unresponsive."},          -- you played during the intro
-        fb_bl_ele_final_scepter_disabled_1 = {"My power! Stopped...", "You will pay, derelict."},   -- the boss got disabled
-
-        -- End of the fight
-        fb_bl_ele_final_scepter_defeat_1 = {"You should consider being overconfident."},                      -- you won
-        fb_bl_ele_final_scepter_gloat_1 = {"Too Slow."},                           -- you lost (Jimbo says it)
-
-        -- Boss memory: the intro when you won or lost against this boss last time
-        fb_bl_ele_final_scepter_rematch_won_1 = {"It's the delinquent again.", "prepare for reinforcement."},
-        fb_bl_ele_final_scepter_rematch_lost_1 = {"", "Consider playing more cards."},
-
-        -- Showdown bosses only: the transformations at 50% and 25% HP
-        fb_bl_ele_final_scepter_phase2_1 = {"You're catching up.", "I'll grow faster."},
-        fb_bl_ele_final_scepter_phase3_1 = {"You're making this worse.", "I cannot let this happen."},
-
-        -- Lines picked by the `line` function in boss.lua
-        fb_bl_ele_final_scepter_defeat_lasthand_1 = {"You managed to escape", "I will come back, bigger."},
-        fb_bl_ele_final_scepter_intro_broke_1 = {"Essentially bankrupt", "Essentially nothing to my size."},
-
-        -- Optional, usually left to the personality (see "Line keys" in the FinalBoss README):
-        -- fb_bl_ele_final_scepter_jab_broke_1, fb_bl_ele_final_scepter_read_onecard_1, fb_bl_ele_final_scepter_idle_1,
-        -- fb_bl_ele_final_scepter_poked_1, fb_bl_ele_final_scepter_fear_1_1, fb_bl_ele_final_scepter_last_words_1, ...
-        },
         labels = {
-            ele_Metal = "Metal",
+            ele_Action = "Action",
             ele_iridescent = "Iridescent",
             ele_tinted = "Tinted",
+            ele_draw = "Draw +2",
+            ele_skip = "Skip",
+            ele_reverse = "Reverse",
+            ele_seven = "Swap",
         },
         dictionary = {
-        k_metal = "Metal",
-        b_metal_cards = "Metal Cards",
+        k_action = "Action",
+        b_action_cards = "Action Cards",
         metal_ready = "Ready!",
 		scepter_up = '+X0.1',
 		equalized = 'Equalized',
@@ -567,7 +726,10 @@ return {
         crit = "Critical Hit!",
         fail = "Critical Fail...",
         tax_up = "Tax Increased",
+        swap = "Swapped",
+        card_draw = "+1 Card Drawn",
         supercrit = "Super Critical Hit!!",
+        k_action_pack = "Uno Pack",
         },
         v_dictionary = {
             a_eqmult = '=#1# Mult',
