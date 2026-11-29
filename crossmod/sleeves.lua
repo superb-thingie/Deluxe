@@ -496,7 +496,7 @@ CardSleeves.Sleeve {
                         play_sound('ele_sfx_amp')
                         local deck_card = G.deck.cards[1] or G.deck
                         attention_text({
-                            text = "X1.25 Base Tax",
+                            text = "X1.11 Base Tax",
                             scale = 0.7,
                             hold = 1.4,
                             backdrop_colour = SMODS.Gradients.ele_amp,
@@ -556,7 +556,7 @@ CardSleeves.Sleeve {
                         play_sound('ele_sfx_amp')
                         local deck_card = G.deck.cards[1] or G.deck
                         attention_text({
-                            text = "X1.25 Base Tax",
+                            text = "X1.11 Base Tax",
                             scale = 0.7,
                             hold = 1.4,
                             backdrop_colour = SMODS.Gradients.ele_amp,
