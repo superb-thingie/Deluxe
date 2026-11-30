@@ -607,3 +607,44 @@ CardSleeves.Sleeve {
         end
     end,
 }
+CardSleeves.Sleeve {
+    key = "allwild",
+    atlas = "sleeves",
+    pos = { x = 5, y = 0 },
+    config = { consumables = { "c_ele_wild_draw_4" } },
+    loc_vars = function(self)
+        local key
+        if self.get_current_deck_key() == "b_ele_allwild" then
+            key = self.key .. "_alt"
+        else
+            key = self.key
+        end
+        return { key = key }
+    end,
+        apply = function(self, sleeve)
+        if self.get_current_deck_key() == "b_ele_allwild" then
+            delay(0.4)
+            G.E_MANAGER:add_event(Event({
+                func = function()
+                    for _, consumable_key in ipairs(self.config.consumables) do
+                        SMODS.add_card({ key = consumable_key })
+                    end
+                    return true
+                end
+            }))
+        end
+    end,
+    calculate = function(self, card, context)
+        if context.create_booster_card and context.booster.config.center.kind == "Action" then
+            return {
+                booster_create_flags = {
+                    set = "Wild_Action",
+                    area = G.pack_cards,
+                    skip_materialize = true,
+                    soulable = true,
+                    key_append = "ele_uno_wild"
+                }
+            }
+        end
+    end
+}

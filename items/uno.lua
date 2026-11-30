@@ -28,7 +28,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -71,7 +80,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -114,7 +132,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -157,7 +184,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -200,7 +236,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -243,7 +288,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -286,7 +340,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -329,7 +392,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -372,7 +444,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -415,7 +496,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -458,7 +548,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -501,7 +600,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -544,7 +652,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -587,7 +704,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -630,7 +756,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -673,7 +808,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select, localize(card.ability.extra.suit, 'suits_plural'), colours = { G.C.SUITS[card.ability.extra.suit] } } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -715,7 +859,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
@@ -757,7 +910,16 @@ SMODS.Consumable {
 	loc_vars = function(self, info_queue, card)
 		return { vars = { card.ability.extra.select } }
 	end,
-    use = function(self)
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
         local cards = {}
         for k, v in ipairs(G.hand.cards) do
             cards[#cards + 1] = v
@@ -816,6 +978,340 @@ SMODS.Consumable {
         return G.hand
     end
 }
+
+SMODS.Consumable {
+    key = "wild_draw_10",
+    set = "Spectral", 
+	atlas = "uno",
+    hidden = true,
+    soul_set = 'Action',
+    pos = { x = 3, y = 4 },
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'immediate',
+            func = function()
+                G.crit_particles = Particles(1, 1, 0, 0, {
+                    timer = 0.015,
+                    scale = 0.3,
+                    initialize = true,
+                    lifespan = 1,
+                    speed = 1.1,
+                    padding = -1,
+                    attach = G.ROOM_ATTACH,
+                    colours = {
+                        G.C.WHITE,
+                        G.C.GOLD,
+                        G.C.DARK_EDITION,
+                    },
+                    fill = true
+                })
+                G.crit_particles.fade_alpha = 1
+                G.crit_particles:fade(0.2, 0)
+                return true
+            end
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            func = (function()
+                play_sound('ele_sfx_crit')
+                card:juice_up(0.4, 0.7)
+                return true
+            end)
+        }))
+        for i = 1, #G.hand.cards do
+            local percent = 0.85 + (i - 0.999) / (#G.hand.cards - 0.998) * 0.3
+            G.E_MANAGER:add_event(Event({
+                trigger = 'after',
+                delay = 0.15,
+                func = function()
+                    local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
+                    G.hand.cards[i]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                    play_sound('tarot2', percent, 0.6)
+                    G.hand.cards[i]:juice_up(0.3, 0.3)
+                    return true
+                end
+            }))
+        end
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 1,
+            func = function()
+                G.crit_particles:remove()
+                G.crit_particles = nil
+                return true
+            end
+        }))
+        delay(0.6)
+    end,
+    can_use = function(self, card)
+        return G.hand
+    end
+}
+SMODS.ConsumableType {
+    key = 'Wild_Action',
+    default = 'c_ele_draw_wild',
+    primary_colour = G.C.UNO,
+    secondary_colour = G.C.UNO,
+    collection_rows = { 4, 4 },
+    shop_rate = 4
+}
+
+SMODS.Consumable {
+    key = "draw_wild",
+    set = "Wild_Action", 
+	atlas = "uno",
+    pos = { x = 0, y = 5 },
+	config = {
+		extra = {
+			select = 2
+		}
+	},
+	loc_vars = function(self, info_queue, card)
+		return { vars = { card.ability.extra.select } }
+	end,
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = (function()
+                for i = 1, #G.hand.highlighted do
+                    G.hand.highlighted[i].ability.ele_draw = true
+                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                end
+                play_sound('tarot2')
+                return true
+            end),
+        }))
+        delay(0.6)
+    end,
+    can_use = function(self, card)
+        return G.hand and #G.hand.highlighted > 0 and #G.hand.highlighted <= card.ability.extra.select
+    end
+}
+SMODS.Consumable {
+    key = "reverse_wild",
+    set = "Wild_Action", 
+	atlas = "uno",
+    pos = { x = 2, y = 5 },
+	config = {
+		extra = {
+			select = 1
+		}
+	},
+	loc_vars = function(self, info_queue, card)
+		return { vars = { card.ability.extra.select } }
+	end,
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = (function()
+                for i = 1, #G.hand.highlighted do
+                    G.hand.highlighted[i].ability.ele_reverse = true
+                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                end
+                play_sound('tarot2')
+                return true
+            end),
+        }))
+        delay(0.6)
+    end,
+    can_use = function(self, card)
+        return G.hand and #G.hand.highlighted > 0 and #G.hand.highlighted <= card.ability.extra.select
+    end
+}
+SMODS.Consumable {
+    key = "skip_wild",
+    set = "Wild_Action", 
+	atlas = "uno",
+    pos = { x = 1, y = 5 },
+	config = {
+		extra = {
+			select = 2
+		}
+	},
+	loc_vars = function(self, info_queue, card)
+		return { vars = { card.ability.extra.select } }
+	end,
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = (function()
+                for i = 1, #G.hand.highlighted do
+                    G.hand.highlighted[i].ability.ele_skip = true
+                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                end
+                play_sound('tarot2')
+                return true
+            end),
+        }))
+        delay(0.6)
+    end,
+    can_use = function(self, card)
+        return G.hand and #G.hand.highlighted > 0 and #G.hand.highlighted <= card.ability.extra.select
+    end
+}
+SMODS.Consumable {
+    key = "wild_wild",
+    set = "Wild_Action", 
+	atlas = "uno",
+    pos = { x = 0, y = 4 },
+	config = {
+		extra = {
+			select = 2,
+		}
+	},
+	loc_vars = function(self, info_queue, card)
+		return { vars = { card.ability.extra.select } }
+	end,
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = (function()
+                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
+                G.hand.highlighted[1]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                G.hand.highlighted[1]:juice_up(0.3, 0.5)
+                play_sound('tarot2')
+                return true
+            end),
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = (function()
+                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
+                G.hand.highlighted[2]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                G.hand.highlighted[2]:juice_up(0.3, 0.5)
+                play_sound('tarot2', 1.1)
+                return true
+            end),
+        }))
+        delay(0.6)
+    end,
+    can_use = function(self, card)
+        return G.hand and #G.hand.highlighted > 0 and #G.hand.highlighted <= card.ability.extra.select
+    end
+}
+SMODS.Consumable {
+    key = "wild_draw_4_wild",
+    set = "Wild_Action", 
+	atlas = "uno",
+    pos = { x = 1, y = 4 },
+	config = {
+		extra = {
+			select = 4,
+		}
+	},
+	loc_vars = function(self, info_queue, card)
+		return { vars = { card.ability.extra.select } }
+	end,
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = function()
+                play_sound('tarot1')
+                card:juice_up(0.3, 0.5)
+                return true
+            end
+        }))
+        local cards = {}
+        for k, v in ipairs(G.hand.cards) do
+            cards[#cards + 1] = v
+          end
+        local _card1 = pseudorandom_element(cards, pseudoseed('wild4'))
+        local _card2 = pseudorandom_element(cards, pseudoseed('wild5'))
+        local _card3 = pseudorandom_element(cards, pseudoseed('wild6'))
+        local _card4 = pseudorandom_element(cards, pseudoseed('wild7'))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = (function()
+                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
+                _card1:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                _card1:juice_up(0.3, 0.5)
+                play_sound('tarot2')
+                return true
+            end),
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = (function()
+                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
+                _card2:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                _card2:juice_up(0.3, 0.5)
+                play_sound('tarot2', 1.1)
+                return true
+            end),
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = (function()
+                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
+                _card3:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                _card3:juice_up(0.3, 0.5)
+                play_sound('tarot2', 1.2)
+                return true
+            end),
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 0.4,
+            func = (function()
+                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
+                _card4:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                _card4:juice_up(0.3, 0.5)
+                play_sound('tarot2', 1.3)
+                return true
+            end),
+        }))
+        delay(0.6)
+    end,
+    can_use = function(self, card)
+        return G.hand
+    end
+}
+
 SMODS.Atlas{
 	key = "boosters",
 	path = "boosters.png",
@@ -839,11 +1335,11 @@ SMODS.Booster {
             key = self.key:sub(1, -3),
         }
     end,
-    ease_background_colour = function(self)
+    ease_background_colour = function(self, card, area, copier)
         ease_colour(G.C.DYN_UI.MAIN, G.C.UNO)
         ease_background_colour { new_colour = G.C.UI.TEXT_INACTIVE, special_colour = darken(G.C.UNO, 0.5), contrast = 3 }
     end,
-    particles = function(self)
+    particles = function(self, card, area, copier)
         G.booster_pack_sparkles = Particles(1, 1, 0, 0, {
             timer = 0.015,
             scale = 0.2,
@@ -861,14 +1357,27 @@ SMODS.Booster {
         G.booster_pack_sparkles:fade(1, 0)
     end,
     create_card = function(self, card, i)
-        return {
-            set = "Action",
-            area = G.pack_cards,
-            skip_materialize = true,
-            soulable = true,
-            key_append =
-            "ele_uno"
-        }
+        local _card
+        if G.GAME.selected_back.effect.center.key == 'b_ele_allwild' and G.GAME.selected_sleeve == "sleeve_ele_allwild" then
+            _card = {
+                set = "Wild_Action",
+                area = G.pack_cards,
+                skip_materialize = true,
+                soulable = true,
+                key_append =
+                "ele_uno_wild"
+            }
+        else
+            _card = {
+                set = "Action",
+                area = G.pack_cards,
+                skip_materialize = true,
+                soulable = true,
+                key_append =
+                "ele_uno"
+            }
+        end
+        return _card
     end,
 }
 SMODS.Booster {
@@ -888,11 +1397,11 @@ SMODS.Booster {
             key = self.key:sub(1, -3),
         }
     end,
-    ease_background_colour = function(self)
+    ease_background_colour = function(self, card, area, copier)
         ease_colour(G.C.DYN_UI.MAIN, G.C.UNO)
         ease_background_colour { new_colour = G.C.UI.TEXT_INACTIVE, special_colour = darken(G.C.UNO, 0.5), contrast = 3 }
     end,
-    particles = function(self)
+    particles = function(self, card, area, copier)
         G.booster_pack_sparkles = Particles(1, 1, 0, 0, {
             timer = 0.015,
             scale = 0.2,
@@ -910,14 +1419,27 @@ SMODS.Booster {
         G.booster_pack_sparkles:fade(1, 0)
     end,
     create_card = function(self, card, i)
-        return {
-            set = "Action",
-            area = G.pack_cards,
-            skip_materialize = true,
-            soulable = true,
-            key_append =
-            "ele_uno"
-        }
+        local _card
+        if G.GAME.selected_back.effect.center.key == 'b_ele_allwild' and G.GAME.selected_sleeve == "sleeve_ele_allwild" then
+            _card = {
+                set = "Wild_Action",
+                area = G.pack_cards,
+                skip_materialize = true,
+                soulable = true,
+                key_append =
+                "ele_uno_wild"
+            }
+        else
+            _card = {
+                set = "Action",
+                area = G.pack_cards,
+                skip_materialize = true,
+                soulable = true,
+                key_append =
+                "ele_uno"
+            }
+        end
+        return _card
     end,
 }
 SMODS.Booster {
@@ -936,11 +1458,11 @@ SMODS.Booster {
             vars = { cfg.choose, cfg.extra },
         }
     end,
-    ease_background_colour = function(self)
+    ease_background_colour = function(self, card, area, copier)
         ease_colour(G.C.DYN_UI.MAIN, G.C.UNO)
         ease_background_colour { new_colour = G.C.UI.TEXT_INACTIVE, special_colour = darken(G.C.UNO, 0.5), contrast = 3 }
     end,
-    particles = function(self)
+    particles = function(self, card, area, copier)
         G.booster_pack_sparkles = Particles(1, 1, 0, 0, {
             timer = 0.015,
             scale = 0.2,
@@ -958,14 +1480,27 @@ SMODS.Booster {
         G.booster_pack_sparkles:fade(1, 0)
     end,
     create_card = function(self, card, i)
-        return {
-            set = "Action",
-            area = G.pack_cards,
-            skip_materialize = true,
-            soulable = true,
-            key_append =
-            "ele_uno"
-        }
+        local _card
+        if G.GAME.selected_back.effect.center.key == 'b_ele_allwild' and G.GAME.selected_sleeve == "sleeve_ele_allwild" then
+            _card = {
+                set = "Wild_Action",
+                area = G.pack_cards,
+                skip_materialize = true,
+                soulable = true,
+                key_append =
+                "ele_uno_wild"
+            }
+        else
+            _card = {
+                set = "Action",
+                area = G.pack_cards,
+                skip_materialize = true,
+                soulable = true,
+                key_append =
+                "ele_uno"
+            }
+        end
+        return _card
     end,
 }
 SMODS.Booster {
@@ -984,7 +1519,7 @@ SMODS.Booster {
             vars = { cfg.choose, cfg.extra },
         }
     end,
-    particles = function(self)
+    particles = function(self, card, area, copier)
         G.booster_pack_sparkles = Particles(1, 1, 0, 0, {
             timer = 0.015,
             scale = 0.2,
@@ -1001,18 +1536,31 @@ SMODS.Booster {
         G.booster_pack_sparkles.fade_alpha = 1
         G.booster_pack_sparkles:fade(1, 0)
     end,
-    ease_background_colour = function(self)
+    ease_background_colour = function(self, card, area, copier)
         ease_colour(G.C.DYN_UI.MAIN, G.C.UNO)
         ease_background_colour { new_colour = G.C.UI.TEXT_INACTIVE, special_colour = darken(G.C.UNO, 0.2), contrast = 3 }
     end,
     create_card = function(self, card, i)
-        return {
-            set = "Action",
-            area = G.pack_cards,
-            skip_materialize = true,
-            soulable = true,
-            key_append =
-            "ele_uno"
-        }
+        local _card
+        if G.GAME.selected_back.effect.center.key == 'b_ele_allwild' and G.GAME.selected_sleeve == "sleeve_ele_allwild" then
+            _card = {
+                set = "Wild_Action",
+                area = G.pack_cards,
+                skip_materialize = true,
+                soulable = true,
+                key_append =
+                "ele_uno_wild"
+            }
+        else
+            _card = {
+                set = "Action",
+                area = G.pack_cards,
+                skip_materialize = true,
+                soulable = true,
+                key_append =
+                "ele_uno"
+            }
+        end
+        return _card
     end,
 }

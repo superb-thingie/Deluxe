@@ -288,3 +288,22 @@ SMODS.Back {
     end
 }
 
+SMODS.Back {
+    key = "allwild",
+    atlas = "backs",
+    pos = { x = 2, y = 1 },
+    calculate = function(self, card, context)
+        if G.GAME.selected_sleeve == "sleeve_ele_allwild" then return end
+        if context.create_booster_card and context.booster.config.center.kind == "Action" then
+            return {
+                booster_create_flags = {
+                    set = "Wild_Action",
+                    area = G.pack_cards,
+                    skip_materialize = true,
+                    soulable = true,
+                    key_append = "ele_uno_wild"
+                }
+            }
+        end
+    end,
+}

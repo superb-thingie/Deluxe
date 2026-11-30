@@ -335,112 +335,112 @@ return {
             c_ele_draw_red = {
                 name = "Draw +2",
                 text = {
-                    "Adds a {O:uno,C:white}Draw 2{} action",
+                    "Adds a {O:action,C:white}Draw 2{} action",
                     "to {C:attention}#1#{} selected {V:1}Heart{} cards",
                 },
             },
             c_ele_draw_yellow = {
                 name = "Draw +2",
                 text = {
-                    "Adds a {O:uno,C:white}Draw 2{} action",
+                    "Adds a {O:action,C:white}Draw 2{} action",
                     "to up to {C:attention}#1#{} selected {V:1}Diamond{} cards",
                 },
             },
             c_ele_draw_green = {
                 name = "Draw +2",
                 text = {
-                    "Adds a {O:uno,C:white}Draw 2{} action",
+                    "Adds a {O:action,C:white}Draw 2{} action",
                     "to up to {C:attention}#1#{} selected {V:1}Club{} cards",
                 },
             },
             c_ele_draw_blue = {
                 name = "Draw +2",
                 text = {
-                    "Adds a {O:uno,C:white}Draw 2{} action",
+                    "Adds a {O:action,C:white}Draw 2{} action",
                     "to up to {C:attention}#1#{} selected {V:1}Spade{} cards",
                 },
             },
             c_ele_skip_red = {
                 name = "Skip",
                 text = {
-                    "Adds a {O:uno,C:white}Skip{} action",
+                    "Adds a {O:action,C:white}Skip{} action",
                     "to up to {C:attention}#1#{} selected {V:1}Heart{} cards",
                 },
             },
             c_ele_skip_yellow = {
                 name = "Skip",
                 text = {
-                    "Adds a {O:uno,C:white}Skip{} action",
+                    "Adds a {O:action,C:white}Skip{} action",
                     "to up to {C:attention}#1#{} selected {V:1}Diamond{} cards",
                 },
             },
             c_ele_skip_green = {
                 name = "Skip",
                 text = {
-                    "Adds a {O:uno,C:white}Skip{} action",
+                    "Adds a {O:action,C:white}Skip{} action",
                     "to up to {C:attention}#1#{} selected {V:1}Club{} cards",
                 },
             },
             c_ele_skip_blue = {
                 name = "Skip",
                 text = {
-                    "Adds a {O:uno,C:white}Skip{} action",
+                    "Adds a {O:action,C:white}Skip{} action",
                     "to up to {C:attention}#1#{} selected {V:1}Spade{} cards",
                 },
             },
             c_ele_reverse_red = {
                 name = "Reverse",
                 text = {
-                    "Adds a {O:uno,C:white}Reverse{} action",
+                    "Adds a {O:action,C:white}Reverse{} action",
                     "to {C:attention}#1#{} selected {V:1}Heart{} card",
                 },
             },
             c_ele_reverse_yellow = {
                 name = "Reverse",
                 text = {
-                    "Adds a {O:uno,C:white}Reverse{} action",
+                    "Adds a {O:action,C:white}Reverse{} action",
                     "to {C:attention}#1#{} selected {V:1}Diamond{} card",
                 },
             },
             c_ele_reverse_green = {
                 name = "Reverse",
                 text = {
-                    "Adds a {O:uno,C:white}Reverse{} action",
+                    "Adds a {O:action,C:white}Reverse{} action",
                     "to {C:attention}#1#{} selected {V:1}Club{} card",
                 },
             },
             c_ele_reverse_blue = {
                 name = "Reverse",
                 text = {
-                    "Adds a {O:uno,C:white}Reverse{} action",
+                    "Adds a {O:action,C:white}Reverse{} action",
                     "to {C:attention}#1#{} selected {V:1}Spade{} card",
                 },
             },
             c_ele_seven_red = {
                 name = "Seven",
                 text = {
-                    "Adds a {O:uno,C:white}Swap{} action",
+                    "Adds a {O:action,C:white}Swap{} action",
                     "to {C:attention}#1#{} selected {V:1}Heart{} card",
                 },
             },
             c_ele_seven_yellow = {
                 name = "Seven",
                 text = {
-                    "Adds a {O:uno,C:white}Swap{} action",
+                    "Adds a {O:action,C:white}Swap{} action",
                     "to {C:attention}#1#{} selected {V:1}Diamond{} card",
                 },
             },
             c_ele_seven_green = {
                 name = "Seven",
                 text = {
-                    "Adds a {O:uno,C:white}Swap{} action",
+                    "Adds a {O:action,C:white}Swap{} action",
                     "to {C:attention}#1#{} selected {V:1}Club{} card",
                 },
             },
             c_ele_seven_blue = {
                 name = "Seven",
                 text = {
-                    "Adds a {O:uno,C:white}Swap{} action",
+                    "Adds a {O:action,C:white}Swap{} action",
                     "to {C:attention}#1#{} selected {V:1}Spade{} card",
                 },
             },
@@ -452,6 +452,43 @@ return {
                 },
             },
             c_ele_wild_draw_4 = {
+                name = "Wild Draw 4",
+                text = {
+                    "Adds a {C:attention}random{} action",
+                    "to {C:attention}#1#{} random cards",
+                },
+            },
+        },
+        Wild_Action = {
+            c_ele_draw_wild = {
+                name = "Wild Draw +2",
+                text = {
+                    "Adds a {O:action,C:white}Draw 2{} action",
+                    "to {C:attention}#1#{} selected cards",
+                },
+            },
+            c_ele_skip_wild = {
+                name = "Wild Skip",
+                text = {
+                    "Adds a {O:action,C:white}Skip{} action",
+                    "to up to {C:attention}#1#{} selected cards",
+                },
+            },
+            c_ele_reverse_wild = {
+                name = "Wild Reverse",
+                text = {
+                    "Adds a {O:action,C:white}Reverse{} action",
+                    "to {C:attention}#1#{} selected card",
+                },
+            },
+            c_ele_wild_wild = {
+                name = "Wild",
+                text = {
+                    "Adds a {C:attention}random{} action",
+                    "to up to {C:attention}#1#{} selected cards",
+                },
+            },
+            c_ele_wild_draw_4_wild = {
                 name = "Wild Draw 4",
                 text = {
                     "Adds a {C:attention}random{} action",
@@ -486,11 +523,18 @@ return {
                 },
             },
             c_ele_draw = {
-                name = "Draw +4",
+                name = "Quadruple",
                 text = {
                     "Gain {C:money}$#1#{}",
                     "Add {C:attention}#2#{} random {C:ele_attenuator}Attenuator{}",
                     "cards to you hand",
+                },
+            },
+            c_ele_wild_draw_10 = {
+                name = "Wild Draw 10",
+                text = {
+                    "Adds a {C:attention}random{} action",
+                    "to {C:legendary,E:1}all held{} cards",
                 },
             },
         },
@@ -550,9 +594,18 @@ return {
                 name = "Utraviolet Deck",
                 text = {
                     "{X:ele_amp,C:white}X#2#{} base tax when hand is played",
-                    "{C:ele_attenuator,T:dd_ele_attenuator}Attenuators{} give",
+                    "{C:ele_attenuator}Attenuators{} give",
                     "{X:ele_amp,C:white}X#3#{} base tax when played",
                     "{C:attention}#1#{} random cards start as {C:ele_attenuator}Attenuators{}",
+                },
+            },
+            b_ele_allwild = {
+                name = "Uno All Wild Deck",
+                text = {
+                    "{O:action,C:white}Action{} cards",
+                    "appear more frequently",
+                    "{O:action,C:white}Uno{} packs contain {C:ele_rainbow,E:1}wild{}",
+                    "versions of{O:action,C:white} Action{} cards",
                 },
             },
         },
@@ -635,6 +688,21 @@ return {
                     "scales {X:ele_amp,C:white}X#4#{} slower"
                 },
             },
+            sleeve_ele_allwild = {
+                name = "Uno All Wild Sleeve",
+                text = {
+                    "{O:action,C:white}Action{} cards",
+                    "appear more frequently",
+                    "{O:action,C:white}Uno{} packs contain {C:ele_rainbow,E:1}wild{}",
+                    "versions of{O:action,C:white} Action{} cards",
+                },
+            },
+            sleeve_ele_allwild_alt = {
+                name = "Uno All Wild Sleeve",
+                text = {
+                    "start with a {O:action,C:white,T:c_ele_wild_draw_4}Wild Draw +4{} card",
+                },
+            },
         },
         Other = {
             ele_draw = {
@@ -669,7 +737,7 @@ return {
                 name = "Uno Pack",
                 text = {
                     "Choose {C:attention}#1#{} of up to",
-                    "{C:attention}#2#{O:uno,C:white} Action{} cards to",
+                    "{C:attention}#2#{O:action,C:white} Action{} cards to",
                     "be used immediately",
                 },
             },
@@ -677,7 +745,7 @@ return {
                 name = "Jumbo Uno Pack",
                 text = {
                     "Choose {C:attention}#1#{} of up to",
-                    "{C:attention}#2#{O:uno,C:white} Action{} cards to",
+                    "{C:attention}#2#{O:action,C:white} Action{} cards to",
                     "be used immediately",
                 },
             },
@@ -685,7 +753,7 @@ return {
                 name = "Mega Uno Pack",
                 text = {
                     "Choose {C:attention}#1#{} of up to",
-                    "{C:attention}#2#{O:uno,C:white} Action{} cards to",
+                    "{C:attention}#2#{O:action,C:white} Action{} cards to",
                     "be used immediately",
                 },
             },
@@ -703,6 +771,7 @@ return {
     misc = {
         labels = {
             ele_Action = "Action",
+            ele_Wild_Action = "Wild Action",
             ele_iridescent = "Iridescent",
             ele_tinted = "Tinted",
             ele_draw = "Draw +2",
@@ -712,7 +781,10 @@ return {
         },
         dictionary = {
         k_action = "Action",
+        k_wild_action = "Wild Action",
         b_action_cards = "Action Cards",
+        b_wild_action_cards = "Wild Action Cards",
+        k_action_pack = "Uno Pack",
         metal_ready = "Ready!",
 		scepter_up = '+X0.1',
 		equalized = 'Equalized',
@@ -729,7 +801,6 @@ return {
         swap = "Swapped",
         card_draw = "+1 Card Drawn",
         supercrit = "Super Critical Hit!!",
-        k_action_pack = "Uno Pack",
         },
         v_dictionary = {
             a_eqmult = '=#1# Mult',
