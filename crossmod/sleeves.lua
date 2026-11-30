@@ -611,7 +611,7 @@ CardSleeves.Sleeve {
     key = "allwild",
     atlas = "sleeves",
     pos = { x = 5, y = 0 },
-    config = { consumables = { "c_ele_wild_draw_4" } },
+    config = { consumables = { "c_ele_wild_draw_4" }, extra = { rate = 1.5 } },
     loc_vars = function(self)
         local key
         if self.get_current_deck_key() == "b_ele_allwild" then
@@ -629,6 +629,14 @@ CardSleeves.Sleeve {
                     for _, consumable_key in ipairs(self.config.consumables) do
                         SMODS.add_card({ key = consumable_key })
                     end
+                    return true
+                end
+            }))
+        else  
+            G.E_MANAGER:add_event(Event({
+                func = function()
+                G.GAME.action_rate = 0
+                G.GAME.wild_action_rate = 4 * self.config.extra.rate
                     return true
                 end
             }))

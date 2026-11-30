@@ -1053,7 +1053,8 @@ SMODS.ConsumableType {
     primary_colour = G.C.UNO,
     secondary_colour = G.C.UNO,
     collection_rows = { 4, 4 },
-    shop_rate = 4
+    shop_rate = 0,
+    no_collection = true
 }
 
 SMODS.Consumable {
@@ -1061,6 +1062,7 @@ SMODS.Consumable {
     set = "Wild_Action", 
 	atlas = "uno",
     pos = { x = 0, y = 5 },
+    no_collection = true,
 	config = {
 		extra = {
 			select = 2
@@ -1102,6 +1104,7 @@ SMODS.Consumable {
     set = "Wild_Action", 
 	atlas = "uno",
     pos = { x = 2, y = 5 },
+    no_collection = true,
 	config = {
 		extra = {
 			select = 1
@@ -1143,6 +1146,7 @@ SMODS.Consumable {
     set = "Wild_Action", 
 	atlas = "uno",
     pos = { x = 1, y = 5 },
+    no_collection = true,
 	config = {
 		extra = {
 			select = 2
@@ -1184,6 +1188,7 @@ SMODS.Consumable {
     set = "Wild_Action", 
 	atlas = "uno",
     pos = { x = 0, y = 4 },
+    no_collection = true,
 	config = {
 		extra = {
 			select = 2,
@@ -1235,6 +1240,8 @@ SMODS.Consumable {
     set = "Wild_Action", 
 	atlas = "uno",
     pos = { x = 1, y = 4 },
+    no_collection = true,
+    no_collection = true,
 	config = {
 		extra = {
 			select = 4,
@@ -1311,7 +1318,75 @@ SMODS.Consumable {
         return G.hand
     end
 }
-
+SMODS.Consumable {
+    key = "wild_draw_10",
+    set = "Spectral", 
+	atlas = "uno",
+    hidden = true,
+    soul_set = 'Wild_Action',
+    pos = { x = 3, y = 4 },
+    no_collection = true,
+    use = function(self, card, area, copier)
+        G.E_MANAGER:add_event(Event({
+            trigger = 'immediate',
+            func = function()
+                G.crit_particles = Particles(1, 1, 0, 0, {
+                    timer = 0.015,
+                    scale = 0.3,
+                    initialize = true,
+                    lifespan = 1,
+                    speed = 1.1,
+                    padding = -1,
+                    attach = G.ROOM_ATTACH,
+                    colours = {
+                        G.C.WHITE,
+                        G.C.GOLD,
+                        G.C.DARK_EDITION,
+                    },
+                    fill = true
+                })
+                G.crit_particles.fade_alpha = 1
+                G.crit_particles:fade(0.2, 0)
+                return true
+            end
+        }))
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            func = (function()
+                play_sound('ele_sfx_crit')
+                card:juice_up(0.4, 0.7)
+                return true
+            end)
+        }))
+        for i = 1, #G.hand.cards do
+            local percent = 0.85 + (i - 0.999) / (#G.hand.cards - 0.998) * 0.3
+            G.E_MANAGER:add_event(Event({
+                trigger = 'after',
+                delay = 0.15,
+                func = function()
+                    local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
+                    G.hand.cards[i]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                    play_sound('tarot2', percent, 0.6)
+                    G.hand.cards[i]:juice_up(0.3, 0.3)
+                    return true
+                end
+            }))
+        end
+        G.E_MANAGER:add_event(Event({
+            trigger = 'after',
+            delay = 1,
+            func = function()
+                G.crit_particles:remove()
+                G.crit_particles = nil
+                return true
+            end
+        }))
+        delay(0.6)
+    end,
+    can_use = function(self, card)
+        return G.hand
+    end
+}
 SMODS.Atlas{
 	key = "boosters",
 	path = "boosters.png",

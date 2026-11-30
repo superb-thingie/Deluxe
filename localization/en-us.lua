@@ -604,8 +604,8 @@ return {
                 text = {
                     "{O:action,C:white}Action{} cards",
                     "appear more frequently",
-                    "{O:action,C:white}Uno{} packs contain {C:ele_rainbow,E:1}wild{}",
-                    "versions of{O:action,C:white} Action{} cards",
+                    "{O:action,C:white} Action{} cards are replaced",
+                    "with their {C:ele_rainbow,E:1}wild{} versions",
                 },
             },
         },
@@ -693,8 +693,8 @@ return {
                 text = {
                     "{O:action,C:white}Action{} cards",
                     "appear more frequently",
-                    "{O:action,C:white}Uno{} packs contain {C:ele_rainbow,E:1}wild{}",
-                    "versions of{O:action,C:white} Action{} cards",
+                    "{O:action,C:white} Action{} cards are replaced",
+                    "with their {C:ele_rainbow,E:1}wild{} versions",
                 },
             },
             sleeve_ele_allwild_alt = {
@@ -771,7 +771,7 @@ return {
     misc = {
         labels = {
             ele_Action = "Action",
-            ele_Wild_Action = "Wild Action",
+            ele_Wild_Action = "Action",
             ele_iridescent = "Iridescent",
             ele_tinted = "Tinted",
             ele_draw = "Draw +2",
@@ -781,9 +781,9 @@ return {
         },
         dictionary = {
         k_action = "Action",
-        k_wild_action = "Wild Action",
+        k_wild_action = "Action",
         b_action_cards = "Action Cards",
-        b_wild_action_cards = "Wild Action Cards",
+        b_wild_action_cards = "Action Cards",
         k_action_pack = "Uno Pack",
         metal_ready = "Ready!",
 		scepter_up = '+X0.1',
