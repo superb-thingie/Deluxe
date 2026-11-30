@@ -67,10 +67,10 @@ return {
         },
         Edition = {
             e_ele_iridescent = {
-                name = "Bloom",
+                name = "Special",
                 text = {
                     "{X:mult,C:white}X#1#{} Mult",
-                    "{X:chips,C:white}X#2#{} Chips",
+                    "{C:attention}before{} scoring",
                 },
             },
             e_ele_tinted = {
@@ -540,11 +540,11 @@ return {
         },
         Tag = {
             tag_ele_irid = {
-                name = "Iridescent Tag",
+                name = "Special Tag",
                 text = {
                     "Next base edition shop",
                     "Joker is free and",
-                    "becomes {C:dark_edition}Bloom",
+                    "becomes {C:dark_edition,T:e_ele_special}Special",
                 },
             },
             tag_ele_tint = {
@@ -552,7 +552,14 @@ return {
                 text = {
                     "Next base edition shop",
                     "Joker is free and",
-                    "becomes {C:dark_edition}Tinted",
+                    "becomes {C:dark_edition,T:e_ele_tinted}Tinted",
+                },
+            },
+            tag_ele_uno = {
+                name = "Uno Tag",
+                text = {
+                    "Gives a free",
+                    "{O:action,C:white}Mega Uno Pack",
                 },
             },
         },

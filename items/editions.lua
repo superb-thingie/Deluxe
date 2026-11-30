@@ -1,4 +1,4 @@
-SMODS.Shader({key = 'bloom', path = 'bloom.fs'})
+SMODS.Shader({key = 'special', path = 'special.fs'})
 SMODS.Sound({key = 'irid', path = 'multi_balance.ogg'})
 SMODS.Shader({key = 'tinted', path = 'tinted.fs'})
 SMODS.Sound({key = 'tint', path = 'e_tinted.ogg'})
@@ -28,23 +28,22 @@ SMODS.Edition {
 }
 SMODS.Edition {
     key = 'iridescent',
-    shader = 'bloom',
-    config = { xmult = 1.25, xchips = 1.25 },
+    shader = 'special',
+    config = { xmult = 3 },
     in_shop = true,
     weight = 3,
     extra_cost = 5,
     sound = { sound = "ele_irid", per = 1.0, vol = 0.7 },
     loc_vars = function(self, info_queue, card)
-        return { vars = { self.config.xmult, self.config.xchips } }
+        return { vars = { self.config.xmult } }
     end,
     get_weight = function(self)
         return (G.GAME.edition_rate - 1) * G.P_CENTERS["e_negative"].weight + G.GAME.edition_rate * self.weight
     end,
     calculate = function(self, card, context)
-        if context.post_joker or (context.main_scoring and context.cardarea == G.play) then
+        if context.initial_scoring_step or ( context.initial_scoring_step and context.cardarea == G.play) then
             return {
-                xmult = self.config.xmult,
-                xchips = self.config.xchips
+                xmult = self.config.xmult
             }
         end
     end
