@@ -10,7 +10,7 @@ This mod currently adds:
 - 11 **blinds**
 - 6 unique **Decks**
 - **Attenuators**, which are detrimental versions of enhanced cards
-- and Action cards, they are UNO themed consumable cards, that add an action to a specific suit card, and actions are centered around not directly giving you chips, mult or money.
+- and **Action** cards, it is a new UNO themed consumable type, that add an action to a specific suit card, and actions are centered around not directly giving you chips, mult or money.
 - there's additionally some other misc content like spectrals, editions etc.
 
 <img width="333" height="216" alt="balatro_deluxe" src="https://github.com/user-attachments/assets/28e4c841-2463-4538-ae5d-8f9c72e50979" />
