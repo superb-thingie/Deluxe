@@ -8,8 +8,9 @@ This mod currently adds:
 - The **Tax** mechanic.
 - 20 **jokers**
 - 11 **blinds**
-- 5 **Decks**
+- 6 unique **Decks**
 - **Attenuators**, which are detrimental versions of enhanced cards
-- and some other misc content like spectrals, editions etc.
+- and Action cards, they are UNO themed consumable cards, that add an action to a specific suit card, and actions are centered around not directly giving you chips, mult or money.
+- there's additionally some other misc content like spectrals, editions etc.
 
 <img width="333" height="216" alt="balatro_deluxe" src="https://github.com/user-attachments/assets/28e4c841-2463-4538-ae5d-8f9c72e50979" />
