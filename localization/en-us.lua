@@ -760,8 +760,9 @@ return {
             ele_seven = {
                 name = "Swap",
                 text = {
-                    "Swap {C:chips}Chips{} and {C:mult}Mult{}",
-                    "when scored",
+                    "{C:green}#1# in #2#{} chance of",
+                    "{C:attention}returning{} to hand",
+                    "after scoring",
                 },
             },
             p_ele_action_normal = {
@@ -829,7 +830,6 @@ return {
         crit = "Critical Hit!",
         fail = "Critical Fail...",
         tax_up = "Tax Increased",
-        swap = "Swapped",
         card_draw = "+1 Card Drawn",
         supercrit = "Super Critical Hit!!",
         enhance = "Enhanced",

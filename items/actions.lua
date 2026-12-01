@@ -93,14 +93,17 @@ SMODS.Sticker {
     pos = { x = 1, y = 1 },
     atlas = 'actions',
     needs_enable_flag = true,
-    config = { swap = true },
+    config = { extra = { denom = 2, num = 1 } },
+    loc_vars = function(self, info_queue, card)
+        return { vars = { self.config.extra.num, self.config.extra.denom } }
+    end,
     calculate = function(self, card, context)
-        if context.main_scoring and context.cardarea == G.play then
+        if context.drawing_to_play_area
+            and context.other_card == card
+            and SMODS.pseudorandom_probability(card, 'seven_comeback', self.config.extra.num, self.config.extra.denom) then
             return {
-                swap = true,
-                message = localize('swap'),
-                colour = SMODS.Gradients.ele_chult
-            }     
+                return_to_hand = true
+            }  
         end
     end
 }
