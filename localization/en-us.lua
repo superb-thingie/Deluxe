@@ -615,6 +615,15 @@ return {
                     "with their {C:ele_rainbow,E:1}wild{} versions",
                 },
             },
+            b_ele_alchemy = {
+                name = "Alchemy Deck",
+                text = {
+                    "{C:ele_attenuator}Attenuators{} are {C:attention}enhanced{}",
+                    "to their {C:attention}enhancement{} equivalent",
+                    "Convert a {C:attention}random{} card in deck",
+                    "into an {C:ele_attenuator}Attenuator{} at end of round",
+                },
+            },
         },
         Sleeve = {
             sleeve_ele_lightning = {
@@ -708,6 +717,21 @@ return {
                 name = "Uno All Wild Sleeve",
                 text = {
                     "start with a {O:action,C:white,T:c_ele_wild_draw_4}Wild Draw +4{} card",
+                },
+            },
+            sleeve_ele_alchemy = {
+                name = "Alchemy Sleeve",
+                text = {
+                    "{C:ele_attenuator}Attenuators{} are {C:attention}enhanced{}",
+                    "to their {C:attention}enhancement{} equivalent",
+                    "Convert a {C:attention}random{} card in deck",
+                    "into an {C:ele_attenuator}Attenuator{} at end of round",
+                },
+            },
+            sleeve_ele_alchemy_alt = {
+                name = "Alchemy Sleeve",
+                text = {
+                    "start with a {C:spectral,T:c_ele_invert}Invert{} card",
                 },
             },
         },
@@ -808,6 +832,7 @@ return {
         swap = "Swapped",
         card_draw = "+1 Card Drawn",
         supercrit = "Super Critical Hit!!",
+        enhance = "Enhanced",
         },
         v_dictionary = {
             a_eqmult = '=#1# Mult',

@@ -330,3 +330,148 @@ SMODS.DrawStep {
         end
     end
 }
+SMODS.Back {
+    key = "alchemy",
+    atlas = "backs",
+    pos = { x = 0, y = 2 },
+    config = { extra = { deck_card = 1 } },
+    calculate = function(self, card, context)
+        if context.after then
+            local enhanced = {}
+            for _, scored_card in ipairs(context.scoring_hand) do
+                if SMODS.has_enhancement(scored_card, 'm_ele_opposite') and not scored_card.debuff and not scored_card.alchemified then
+                    enhanced[#enhanced + 1] = scored_card
+                    scored_card.alchemified = true
+                    scored_card:set_ability('m_bonus', nil, true)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            scored_card:juice_up()
+                            scored_card.alchemified = nil
+                            return true
+                        end
+                    }))
+                end
+                if SMODS.has_enhancement(scored_card, 'm_ele_invert') and not scored_card.debuff and not scored_card.alchemified then
+                    enhanced[#enhanced + 1] = scored_card
+                    scored_card.alchemified = true
+                    scored_card:set_ability('m_mult', nil, true)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            scored_card:juice_up()
+                            scored_card.alchemified = nil
+                            return true
+                        end
+                    }))
+                end
+                if SMODS.has_enhancement(scored_card, 'm_ele_lead') and not scored_card.debuff and not scored_card.alchemified then
+                    enhanced[#enhanced + 1] = scored_card
+                    scored_card.alchemified = true
+                    scored_card:set_ability('m_gold', nil, true)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            scored_card:juice_up()
+                            scored_card.alchemified = nil
+                            return true
+                        end
+                    }))
+                end
+                if SMODS.has_enhancement(scored_card, 'm_ele_radio') and not scored_card.debuff and not scored_card.alchemified then
+                    enhanced[#enhanced + 1] = scored_card
+                    scored_card.alchemified = true
+                    scored_card:set_ability('m_steel', nil, true)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            scored_card:juice_up()
+                            scored_card.alchemified = nil
+                            return true
+                        end
+                    }))
+                end
+                if SMODS.has_enhancement(scored_card, 'm_ele_mag') and not scored_card.debuff and not scored_card.alchemified then
+                    enhanced[#enhanced + 1] = scored_card
+                    scored_card.alchemified = true
+                    scored_card:set_ability('m_wild', nil, true)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            scored_card:juice_up()
+                            scored_card.alchemified = nil
+                            return true
+                        end
+                    }))
+                end
+                if SMODS.has_enhancement(scored_card, 'm_ele_hollow') and not scored_card.debuff and not scored_card.alchemified then
+                    enhanced[#enhanced + 1] = scored_card
+                    scored_card.alchemified = true
+                    scored_card:set_ability('m_stone', nil, true)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            scored_card:juice_up()
+                            scored_card.alchemified = nil
+                            return true
+                        end
+                    }))
+                end
+                if SMODS.has_enhancement(scored_card, 'm_ele_fragile') and not scored_card.debuff and not scored_card.alchemified then
+                    enhanced[#enhanced + 1] = scored_card
+                    scored_card.alchemified = true
+                    scored_card:set_ability('m_glass', nil, true)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            scored_card:juice_up()
+                            scored_card.alchemified = nil
+                            return true
+                        end
+                    }))
+                end
+                if SMODS.has_enhancement(scored_card, 'm_ele_corrupt') and not scored_card.debuff and not scored_card.alchemified then
+                    enhanced[#enhanced + 1] = scored_card
+                    scored_card.alchemified = true
+                    scored_card:set_ability('m_lucky', nil, true)
+                    G.E_MANAGER:add_event(Event({
+                        func = function()
+                            scored_card:juice_up()
+                            scored_card.alchemified = nil
+                            return true
+                        end
+                    }))
+                end
+            end
+            if #enhanced > 0 then
+                return {
+                    message = localize ('enhance'),
+                    colour = SMODS.Gradients.ele_rainbow
+                }
+            end
+        end
+        if context.end_of_round and context.main_eval then
+            local attenuator = SMODS.poll_enhancement { 
+                key = "ele_alchemy", 
+                guaranteed = true, 
+                options = { 
+                    'm_ele_opposite', 'm_ele_invert','m_ele_lead',
+                    'm_ele_radio', 'm_ele_mag','m_ele_corrupt', 
+                    'm_ele_fragile',
+                } 
+            }
+            for i = 1, self.config.extra.deck_card do
+                draw_card(G.deck, G.play)
+            end
+            delay(1)
+            for i = 1, self.config.extra.deck_card do
+                G.E_MANAGER:add_event(Event({
+                    func = function()
+                        G.play.cards[i]:juice_up()
+                        G.play.cards[i]:set_ability(attenuator)
+                        SMODS.calculate_effect({message = localize({set = 'Enhanced', key = attenuator, type = 'name_text'}), instant = true}, G.play.cards[i])
+                        return true
+                    end
+                }))
+                delay(1)
+            end
+            delay(1)
+            for i = 1, self.config.extra.deck_card do
+                draw_card(G.play, G.deck)
+            end
+        end
+    end,
+}
