@@ -619,7 +619,7 @@ return {
                 name = "Alchemy Deck",
                 text = {
                     "{C:ele_attenuator}Attenuators{} are {C:attention}enhanced{}",
-                    "to their {C:attention}enhancement{} equivalent",
+                    "to their {C:attention}enhancement{} equivalent after scoring",
                     "Convert a {C:attention}random{} card in deck",
                     "into an {C:ele_attenuator}Attenuator{} at end of round",
                 },
@@ -723,7 +723,7 @@ return {
                 name = "Alchemy Sleeve",
                 text = {
                     "{C:ele_attenuator}Attenuators{} are {C:attention}enhanced{}",
-                    "to their {C:attention}enhancement{} equivalent",
+                    "to their {C:attention}enhancement{} equivalent after scoring",
                     "Convert a {C:attention}random{} card in deck",
                     "into an {C:ele_attenuator}Attenuator{} at end of round",
                 },
@@ -731,7 +731,7 @@ return {
             sleeve_ele_alchemy_alt = {
                 name = "Alchemy Sleeve",
                 text = {
-                    "start with a {C:spectral,T:c_ele_invert}Invert{} card",
+                    "start with an {C:spectral,T:c_ele_invert}Invert{} card",
                 },
             },
         },
