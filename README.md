@@ -6,7 +6,7 @@ The most notable addition is Tax, a new 3rd factor alongside chips and mult, and
 # Current Features
 This mod currently adds:
 - The **Tax** mechanic.
-- 26 **jokers**
+- 20 **jokers**
 - 11 **blinds**
 - 7 unique **Decks**
 - **Attenuators**, which are detrimental versions of enhanced cards
