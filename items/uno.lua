@@ -11,7 +11,7 @@ SMODS.ConsumableType {
     primary_colour = G.C.UNO,
     secondary_colour = G.C.UNO,
     collection_rows = { 4, 4 },
-    shop_rate = 4
+    shop_rate = 2
 }
 
 SMODS.Consumable {
