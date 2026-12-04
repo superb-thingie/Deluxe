@@ -40,32 +40,84 @@ SMODS.Sticker {
         return { vars = { self.config.extra.blind_size } }
     end,
     calculate = function(self, card, context)
-        if context.main_scoring and context.cardarea == G.play then
+        if not (context.main_scoring and context.cardarea == G.play) then
+            return
+        end
+        local blind = G.GAME.blind
+        if not blind then return end
+        blind.skip_queue = blind.skip_queue or {}
+        table.insert(blind.skip_queue, {
+            reduction = self.config.extra.blind_size,
+            card = card
+        })
+        if blind.skip_event_active then return end
+        blind.skip_event_active = true
+        local duration = 120
+        local step = 0
+        local final_chips
+        local chip_mod
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.2,
-            func = function()
-                G.GAME.blind.chips = math.floor(G.GAME.blind.chips -
-                    G.GAME.blind.chips * ((self.config.extra.blind_size / 100) or 1.0))
-                G.GAME.blind.chip_text = number_format(G.GAME.blind.chips)
+            blocking = true,
 
-                local chips_UI = G.hand_text_area.blind_chips
+            func = function()
+                if G.GAME.blind ~= blind then
+                    blind.skip_event_active = false
+                    return true
+                end
+                local activation_delay = 0
+                if activation_delay > 0 then
+                    activation_delay = activation_delay - 1
+                    return false
+                end
+                -- Start the next reduction.
+                if not final_chips then
+                    local activation = table.remove(blind.skip_queue, 1)
+                    if not activation then
+                        blind.skip_event_active = false
+
+                        if G.GAME.chips >= blind.chips
+                        and not blind.skip_round_triggered then
+                            blind.skip_round_triggered = true
+                            end_round()
+                        end
+                        return true
+                    end
+                    if activation.card and not activation.card.removed then
+                        activation.card:juice_up(0.3, 0.5)
+                    end
+                    local start_chips = blind.chips
+                    final_chips = math.floor(
+                        start_chips * (1 - activation.reduction / 100)
+                    )
+                    chip_mod = (start_chips - final_chips) / duration
+                    step = 0
+                end
+                step = step + 1
+                blind.chips = math.max(
+                    final_chips,
+                    blind.chips - G.SETTINGS.GAMESPEED * chip_mod
+                )
+                blind.chip_text = number_format(blind.chips)
                 G.FUNCS.blind_chip_UI_scale(G.hand_text_area.blind_chips)
                 G.HUD_blind:recalculate()
-                chips_UI:juice_up()
-
-                if not silent then play_sound('xblindsize') end
-                
-                if G.GAME.chips - G.GAME.blind.chips >= 0 then
-                    G.STATE = G.STATES.HAND_PLAYED
-                    G.STATE_COMPLETE = true
-                    end_round()
+                if step % 5 == 0 then
+                    play_sound('chips1', 1 - step * 0.005)
                 end
-                
-                return true
+                if step >= duration or blind.chips <= final_chips then
+                    blind.chips = final_chips
+                    blind.chip_text = number_format(blind.chips)
+                    G.FUNCS.blind_chip_UI_scale(G.hand_text_area.blind_chips)
+                    G.HUD_blind:recalculate()
+                    blind:wiggle()
+                    G.hand_text_area.blind_chips:juice_up()
+                    final_chips = nil
+                    activation_delay = 15
+                end
+                return false
             end
         }))
-        end
     end
 }
 SMODS.Sticker {
