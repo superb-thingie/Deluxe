@@ -85,15 +85,15 @@ return {
             bl_ele_candle_final = {
                 name = "Tangerine Candle",
                 text = {
-                    "Base Chips and",
-                    "Mult are divided by 8",
+					'Chips and Mult are',
+					'Compressed after calculation'
                 },
             },
             bl_ele_club_final = {
-                name = "Aquamarine Club",
+                name = "Citrine Club",
                 text = {
-                    "Set level of",
-                    "poker hand to 1",
+                    "Round score is",
+                    "divided by #1# every hand",
                 },
             },
             bl_ele_scepter_final = {
@@ -149,8 +149,15 @@ return {
             bl_ele_laconism = {
                 name = "The Laconism",
                 text = {
-					'Chips and Mult are',
-					'Compressed after calculation'
+                    "Round score is",
+                    "divided by #1# every hand",
+                },
+            },
+            bl_ele_fox = {
+                name = "The Goose",
+                text = {
+                    "Cards played previously",
+                    "this Ante give +#1# Tax ",
                 },
             },
         },

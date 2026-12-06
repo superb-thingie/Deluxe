@@ -38,13 +38,16 @@ SMODS.Consumable {
                 return true
             end
         }))
+        -- adds draw 2 stickers to selected cards, same thing with the new 16 action cards
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_draw = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_draw then
+                        G.hand.highlighted[i].ability.ele_draw = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -95,8 +98,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_draw = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_draw then
+                        G.hand.highlighted[i].ability.ele_draw = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -147,8 +152,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_draw = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_draw then
+                        G.hand.highlighted[i].ability.ele_draw = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -199,8 +206,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_draw = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_draw then
+                        G.hand.highlighted[i].ability.ele_draw = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -251,8 +260,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_skip = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_skip then
+                        G.hand.highlighted[i].ability.ele_skip = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -303,8 +314,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_skip = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_skip then
+                        G.hand.highlighted[i].ability.ele_skip = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -355,8 +368,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_skip = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_skip then
+                        G.hand.highlighted[i].ability.ele_skip = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -407,8 +422,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_skip = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_skip then
+                        G.hand.highlighted[i].ability.ele_skip = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -459,8 +476,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_reverse = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_reverse then
+                        G.hand.highlighted[i].ability.ele_reverse = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -511,8 +530,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_reverse = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_reverse then
+                        G.hand.highlighted[i].ability.ele_reverse = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -563,8 +584,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_reverse = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_reverse then
+                        G.hand.highlighted[i].ability.ele_reverse = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -615,8 +638,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_reverse = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_reverse then
+                        G.hand.highlighted[i].ability.ele_reverse = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -667,8 +692,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_seven = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_seven then
+                        G.hand.highlighted[i].ability.ele_seven = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -719,8 +746,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_seven = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_seven then
+                        G.hand.highlighted[i].ability.ele_seven = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -771,8 +800,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_seven = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_seven then
+                        G.hand.highlighted[i].ability.ele_seven = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -823,8 +854,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_seven = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_seven then
+                        G.hand.highlighted[i].ability.ele_seven = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -873,10 +906,18 @@ SMODS.Consumable {
             trigger = 'after',
             delay = 0.4,
             func = (function()
+                -- first define a set of actions
                 local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                G.hand.highlighted[1]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                G.hand.highlighted[1]:juice_up(0.3, 0.5)
-                play_sound('tarot2')
+                -- if carddosnt contain any actions
+                if not ( G.hand.highlighted[1].ability.ele_seven 
+                    or G.hand.highlighted[1].ability.ele_draw 
+                    or G.hand.highlighted[1].ability.ele_skip 
+                    or G.hand.highlighted[1].ability.ele_reverse ) then
+                    -- takes a random action from that set
+                    G.hand.highlighted[1]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                    G.hand.highlighted[1]:juice_up(0.3, 0.5)
+                    play_sound('tarot2')
+                end
                 return true
             end),
         }))
@@ -885,9 +926,15 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                G.hand.highlighted[2]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                G.hand.highlighted[2]:juice_up(0.3, 0.5)
-                play_sound('tarot2', 1.1)
+                -- same thing here but for second card, i could compress into a for loop but if it works then it works
+                if not ( G.hand.highlighted[2].ability.ele_seven 
+                    or G.hand.highlighted[2].ability.ele_draw 
+                    or G.hand.highlighted[2].ability.ele_skip 
+                    or G.hand.highlighted[2].ability.ele_reverse ) then
+                    G.hand.highlighted[2]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                    G.hand.highlighted[2]:juice_up(0.3, 0.5)
+                    play_sound('tarot2')
+                end
                 return true
             end),
         }))
@@ -921,61 +968,49 @@ SMODS.Consumable {
             end
         }))
         local cards = {}
-        for k, v in ipairs(G.hand.cards) do
-            cards[#cards + 1] = v
-          end
-        local _card1 = pseudorandom_element(cards, pseudoseed('wild4'))
-        local _card2 = pseudorandom_element(cards, pseudoseed('wild5'))
-        local _card3 = pseudorandom_element(cards, pseudoseed('wild6'))
-        local _card4 = pseudorandom_element(cards, pseudoseed('wild7'))
+        -- get cards that don't already have an action
+        for _, v in ipairs(G.hand.cards) do
+            if not (v.ability.ele_draw or v.ability.ele_skip or v.ability.ele_reverse or v.ability.ele_seven) then
+                cards[#cards + 1] = v
+            end
+        end
+        local selected = {}
+        -- select up to 4 unique cards
+        for i = 1, math.min(card.ability.extra.select, #cards) do
+            local chosen = pseudorandom_element(cards, pseudoseed('wild4_' .. i))
+            selected[#selected + 1] = chosen
+            -- remove selected card from the candidate pool
+            for j, v in ipairs(cards) do
+                if v == chosen then
+                    table.remove(cards, j)
+                    break
+                end
+            end
+        end
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
-            func = (function()
+            func = function()
                 local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                _card1:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                _card1:juice_up(0.3, 0.5)
+                for i, v in ipairs(selected) do
+                    v:add_sticker(pseudorandom_element(actions, pseudoseed('wild_action_' .. i)), true)
+                    v:juice_up(0.3, 0.5)
+                end
                 play_sound('tarot2')
                 return true
-            end),
-        }))
-        G.E_MANAGER:add_event(Event({
-            trigger = 'after',
-            delay = 0.4,
-            func = (function()
-                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                _card2:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                _card2:juice_up(0.3, 0.5)
-                play_sound('tarot2', 1.1)
-                return true
-            end),
-        }))
-        G.E_MANAGER:add_event(Event({
-            trigger = 'after',
-            delay = 0.4,
-            func = (function()
-                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                _card3:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                _card3:juice_up(0.3, 0.5)
-                play_sound('tarot2', 1.2)
-                return true
-            end),
-        }))
-        G.E_MANAGER:add_event(Event({
-            trigger = 'after',
-            delay = 0.4,
-            func = (function()
-                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                _card4:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                _card4:juice_up(0.3, 0.5)
-                play_sound('tarot2', 1.3)
-                return true
-            end),
+            end,
         }))
         delay(0.6)
     end,
     can_use = function(self, card)
-        return G.hand
+        if not G.hand then return false end
+        local count = 0
+        for _, v in ipairs(G.hand.cards) do
+            if not (v.ability.ele_draw or v.ability.ele_skip or v.ability.ele_reverse or v.ability.ele_seven) then
+                count = count + 1
+            end
+        end
+        return count > 0
     end
 }
 
@@ -1044,7 +1079,7 @@ SMODS.Consumable {
         delay(0.6)
     end,
     can_use = function(self, card)
-        return G.hand
+        return G.hand and #G.hand.cards > 1
     end
 }
 SMODS.ConsumableType {
@@ -1086,8 +1121,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_draw = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_draw then
+                        G.hand.highlighted[i].ability.ele_draw = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -1128,8 +1165,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_reverse = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_reverse then
+                        G.hand.highlighted[i].ability.ele_reverse = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -1170,8 +1209,10 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 for i = 1, #G.hand.highlighted do
-                    G.hand.highlighted[i].ability.ele_skip = true
-                    G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    if not G.hand.highlighted[i].ability.ele_skip then
+                        G.hand.highlighted[i].ability.ele_skip = true
+                        G.hand.highlighted[i]:juice_up(0.3, 0.5)
+                    end
                 end
                 play_sound('tarot2')
                 return true
@@ -1211,10 +1252,18 @@ SMODS.Consumable {
             trigger = 'after',
             delay = 0.4,
             func = (function()
+                -- first define a set of actions
                 local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                G.hand.highlighted[1]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                G.hand.highlighted[1]:juice_up(0.3, 0.5)
-                play_sound('tarot2')
+                -- if carddosnt contain any actions
+                if not ( G.hand.highlighted[1].ability.ele_seven 
+                    or G.hand.highlighted[1].ability.ele_draw 
+                    or G.hand.highlighted[1].ability.ele_skip 
+                    or G.hand.highlighted[1].ability.ele_reverse ) then
+                    -- takes a random action from that set
+                    G.hand.highlighted[1]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                    G.hand.highlighted[1]:juice_up(0.3, 0.5)
+                    play_sound('tarot2')
+                end
                 return true
             end),
         }))
@@ -1223,9 +1272,15 @@ SMODS.Consumable {
             delay = 0.4,
             func = (function()
                 local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                G.hand.highlighted[2]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                G.hand.highlighted[2]:juice_up(0.3, 0.5)
-                play_sound('tarot2', 1.1)
+                -- same thing here but for second card, i could compress into a for loop but if it works then it works
+                if not ( G.hand.highlighted[2].ability.ele_seven 
+                    or G.hand.highlighted[2].ability.ele_draw 
+                    or G.hand.highlighted[2].ability.ele_skip 
+                    or G.hand.highlighted[2].ability.ele_reverse ) then
+                    G.hand.highlighted[2]:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
+                    G.hand.highlighted[2]:juice_up(0.3, 0.5)
+                    play_sound('tarot2')
+                end
                 return true
             end),
         }))
@@ -1261,61 +1316,47 @@ SMODS.Consumable {
             end
         }))
         local cards = {}
-        for k, v in ipairs(G.hand.cards) do
-            cards[#cards + 1] = v
-          end
-        local _card1 = pseudorandom_element(cards, pseudoseed('wild4'))
-        local _card2 = pseudorandom_element(cards, pseudoseed('wild5'))
-        local _card3 = pseudorandom_element(cards, pseudoseed('wild6'))
-        local _card4 = pseudorandom_element(cards, pseudoseed('wild7'))
+        -- same thing as normal wild draw +4
+        for _, v in ipairs(G.hand.cards) do
+            if not (v.ability.ele_draw or v.ability.ele_skip or v.ability.ele_reverse or v.ability.ele_seven) then
+                cards[#cards + 1] = v
+            end
+        end
+        local selected = {}
+        for i = 1, math.min(card.ability.extra.select, #cards) do
+            local chosen = pseudorandom_element(cards, pseudoseed('wild4_' .. i))
+            selected[#selected + 1] = chosen
+            for j, v in ipairs(cards) do
+                if v == chosen then
+                    table.remove(cards, j)
+                    break
+                end
+            end
+        end
         G.E_MANAGER:add_event(Event({
             trigger = 'after',
             delay = 0.4,
-            func = (function()
+            func = function()
                 local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                _card1:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                _card1:juice_up(0.3, 0.5)
+                for i, v in ipairs(selected) do
+                    v:add_sticker(pseudorandom_element(actions, pseudoseed('wild_action_' .. i)), true)
+                    v:juice_up(0.3, 0.5)
+                end
                 play_sound('tarot2')
                 return true
-            end),
-        }))
-        G.E_MANAGER:add_event(Event({
-            trigger = 'after',
-            delay = 0.4,
-            func = (function()
-                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                _card2:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                _card2:juice_up(0.3, 0.5)
-                play_sound('tarot2', 1.1)
-                return true
-            end),
-        }))
-        G.E_MANAGER:add_event(Event({
-            trigger = 'after',
-            delay = 0.4,
-            func = (function()
-                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                _card3:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                _card3:juice_up(0.3, 0.5)
-                play_sound('tarot2', 1.2)
-                return true
-            end),
-        }))
-        G.E_MANAGER:add_event(Event({
-            trigger = 'after',
-            delay = 0.4,
-            func = (function()
-                local actions = { "ele_draw", "ele_skip", "ele_reverse", "ele_seven" }
-                _card4:add_sticker(pseudorandom_element(actions, pseudoseed("c_ele_wild")), true)
-                _card4:juice_up(0.3, 0.5)
-                play_sound('tarot2', 1.3)
-                return true
-            end),
+            end,
         }))
         delay(0.6)
     end,
     can_use = function(self, card)
-        return G.hand
+        if not G.hand then return false end
+        local count = 0
+        for _, v in ipairs(G.hand.cards) do
+            if not (v.ability.ele_draw or v.ability.ele_skip or v.ability.ele_reverse or v.ability.ele_seven) then
+                count = count + 1
+            end
+        end
+        return count > 0
     end
 }
 SMODS.Consumable {
